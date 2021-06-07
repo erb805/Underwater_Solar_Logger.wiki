@@ -1,7 +1,7 @@
 Test of IR Transmission:
 [IR Demo](https://www.youtube.com/watch?v=BwyWE12BOYc)
 
-Testing Baseline Power Usage of Solar Logger (Sending IR Data State):
+Testing Baseline Power Usage of Solar Logger (Recording Data State):
 ![](https://lh3.googleusercontent.com/5qUpASMALGd2qaiPdS1TkXmldXSlfRTWmW-D5oJLNchZcGfQsvuSxd6a341Ez26TVjWa2cX2xDI5gvbAcjI6sIsCoMwh3FzsSpopZ20LoqyWAFeWsxfeQNfTnSe78hLmJGdqmLS4stpyIXgqfugPJmx6faBmu-84HheBMDn38xZ6Ge0shzE1bz-TVQ_OG2ZBpFAmACfhTILhHHW5EpiTjmruV2uh-kP8gKbDGoXgX6SL8CDIiNEN63ICUSCGdUYwJRnvHLgTolH8JSmRddnWUTP9gsVucY1ZRWQ5-j70MiIbC5pZlXWG0_GLJFakdIc-ds85hoi_EZpwyVY06qjWIfD79GfxQhijRM_daf0JR2D4sA5XTwUlkxLD2ZgnwCz2Y8Ks_k06DXWUZXTQOM-gZ_oR5KercrJ5fQNlFVFV74UavW4oE0B7oT18UwlFrzBkRUAVQHTNgRClFa5I3PesRKaFSBQfKAqpsL2b9KcCIborOcVSqNga-HyeGeUBUAHi9uLYzJffWN1F2Qc9GlRY0MP6zL8pwEMDsz-sYQdFFlGmtPp8DQBeQweT01A14BZdj39hZianZeId7u11ix8HAVd8ndAJreAxAuW0MlLaYjgIAYAPUafOhzhGSa4vHeggK1GoCYkW7y3u8DfEsvZ50brJrRpVRqQ-qGbtOCHQQzirDvLhP0S6mIj7NYx5x98jWn1wf1rDkBuiwkL-M-mD8YWU4g=w1292-h969-no?authuser=0)
 
 We can see in this image that the board is drawing 18mA at 3.9V while recording Data (70mW)
