@@ -2,17 +2,17 @@ Test of IR Transmission:
 [IR Demo](https://www.youtube.com/watch?v=BwyWE12BOYc)
 
 Testing Baseline Power Usage of Solar Logger (Recording Data State):
-![](https://lh3.googleusercontent.com/5qUpASMALGd2qaiPdS1TkXmldXSlfRTWmW-D5oJLNchZcGfQsvuSxd6a341Ez26TVjWa2cX2xDI5gvbAcjI6sIsCoMwh3FzsSpopZ20LoqyWAFeWsxfeQNfTnSe78hLmJGdqmLS4stpyIXgqfugPJmx6faBmu-84HheBMDn38xZ6Ge0shzE1bz-TVQ_OG2ZBpFAmACfhTILhHHW5EpiTjmruV2uh-kP8gKbDGoXgX6SL8CDIiNEN63ICUSCGdUYwJRnvHLgTolH8JSmRddnWUTP9gsVucY1ZRWQ5-j70MiIbC5pZlXWG0_GLJFakdIc-ds85hoi_EZpwyVY06qjWIfD79GfxQhijRM_daf0JR2D4sA5XTwUlkxLD2ZgnwCz2Y8Ks_k06DXWUZXTQOM-gZ_oR5KercrJ5fQNlFVFV74UavW4oE0B7oT18UwlFrzBkRUAVQHTNgRClFa5I3PesRKaFSBQfKAqpsL2b9KcCIborOcVSqNga-HyeGeUBUAHi9uLYzJffWN1F2Qc9GlRY0MP6zL8pwEMDsz-sYQdFFlGmtPp8DQBeQweT01A14BZdj39hZianZeId7u11ix8HAVd8ndAJreAxAuW0MlLaYjgIAYAPUafOhzhGSa4vHeggK1GoCYkW7y3u8DfEsvZ50brJrRpVRqQ-qGbtOCHQQzirDvLhP0S6mIj7NYx5x98jWn1wf1rDkBuiwkL-M-mD8YWU4g=w1292-h969-no?authuser=0)
+![](https://github.com/erb805/Senior-Project-Photos/blob/main/IMG_20210606_172351089.jpg?raw=true)
 
 We can see in this image that the board is drawing 18mA at 3.9V while recording Data (70mW)
 
 Testing Power Usage of Solar Logger while sending IR Data:
-![](https://lh3.googleusercontent.com/fife/AAWUweUNY42F7a-K2enFg3SMbUNcTyxkxFLrFgtIJ_bkxvQzcQBN5Zdrl4oi4UmCQdh8Jp4pONb_w4C2ph6BnrLaPlZ5M2IWn_2Z21v-QfrxsdRvaKiW6x_ujjhwPY4YPWgVUGUpsl62cguluuSFn5atHqR2c_Mvof3lSOZr55DUwSuAywFqNdfVIYVyLGF8fqZ8c8qpjnbid1D-a3nKiniVh-K7Ki5lDBb0bk1zvNAguZ-FqOyIHU6ALPGcs2mpXrOJ4z3ZqC_euzocvP7HIUgF7VL6sH0c5ps-d2A4x7WdC7SLdtQcf5CO4kPcpKeIk_6qMoXBZlFbfzaujo3V1qxLN6VZ__pD9_-smoOffjcoMXLganuNHv6JLD98U508O8us6MkoPhxaL2JQeVwHLeIr8Isc1Wc5jo2A_wHZfPcbYoZZFHPmYFfCF6EkZ02_o2boDquOv9SDaicLPOdpGMKvUaPkNwC0sbcW8a8juBDHuzKLav-ub3e9NAIKVrbml8vdnaiwu-tfSjmxO0lAh1mX4ijbr9L_JGzaGAr6gyMeoupBZIMqfMkdFTR0cwOWPNd4iL3qXNPBzO9d01y9ToApP8IX_U3cbj2OsA8F22UPHbU3Q_9c_QcoryhV-hG_ECkrGAaAHRGoAAXuMMiKuKq36r21dwo9E4iDpQTXpPGG36hT2O5GF7q95c4O0mx4xD8fOmuN2KlCZupm9HM68iN_6c99MLisJGdmqd7B9h-pp895n9Q=s1292-w1292-h969-no?authuser=0)
+![](https://github.com/erb805/Senior-Project-Photos/blob/main/IMG_20210606_172611428.jpg?raw=true)
 
 
 We can see in this image that the board is drawing 34mA at 3.9V while sending IR Data (134mW)
 
 Testing that the Solar Logger actually charges a battery (this is kind of the whole point)
-![](https://lh3.googleusercontent.com/fife/AAWUweUvQnxWFWEDQNhIfxh7F1b2cwtLkd_K4IACR5I3W0eV4s4gjBdw7n_nPhjGmb-TkcMfk7rdTVDwT6rAYlAPjNGxev4-7fjTRvm3o6Y4JvYKwtUB-nciQ4-F6FB6ekeyCzqIRf3Us9U15pPUcIjMszgzaoP0tnLuaTeCMgnC1jIMPXA2gEaQwzQPAs00UredMMaeWiNHi09beJyCTCSnqsH_6Ck_yt4GvGl7iZiH_Fs4DBM76PtNBjmxe3_hq-veOff2neHqCsPixrMhuEoVGHnx8km2I2NO-8eQZXddYUtRBt3F0aiOiJlHtMKjj8DMXewr1_AnLRNa60F5-o0QvHAMB-Ll5VeIZC5bHzGWmnDyqYHCgNtMU4c7AzzOapSFnYluOj_XY2OZKviXY5PL_lFS7IV3FnzFwYnpV0lbFM8dYkxwhhCHEhgsM3aeXmZ2maGuAqU5CXtn5YUY4qAL6W4-TStAKtz74XZuDeQpUraArJeFjdUMseRW5CgoNPjHEE3UQCV0g3OhXDdU-ZWabwJC9mFH1jkUEctIhag0vuJlWQkXHKbH4yRQqPZ3rYgs3na-Z_fuWvZSr0LV_tR8hIFNQygM0mCdrJSEZLZHqbZ1-D6M55ieMkUScEEoCqEv-32Xl2yNcVnB1HZ6vGYzJmMptKqAVyxOZ7x6Nuhny65tQP7fuCcQFcPR5LOI7r2UbTkX4qVTn_U6ANsnKkMZDOAP06cqGCMxwOlr1KI=s969-w727-h969-no?authuser=0)
+![](https://github.com/erb805/Senior-Project-Photos/blob/main/IMG_20210606_173833335.jpg?raw=true)
 
 We can see in this image that when a 40W incandescent light bulb is lit above the solar panel, the polarity of the current coming out of the battery becomes positive. This means the battery is charging with a current of 4mA! The output from this light bulb is also far weaker than the sun, so we should get better results from actual sunlight
