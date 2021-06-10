@@ -1,4 +1,5 @@
 Welcome to the Underwater Solar Logger wiki!
+
 This wiki was created on June 10, 2021 as a way to document my Senior Project.
 ![](https://github.com/erb805/Senior-Project-Photos/blob/main/clear_water.jpg?raw=true)
 ![](https://github.com/erb805/Senior-Project-Photos/blob/main/Complete_Logger_Diagram_bb.png?raw=true)
