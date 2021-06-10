@@ -1,1 +1,0 @@
-[Insert state diagrams for receiver module and python logger]
