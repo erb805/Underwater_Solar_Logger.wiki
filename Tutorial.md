@@ -23,3 +23,23 @@ You will need the following Hardware:
 Wire up the logger and receiver according to the following circuit diagrams
 ![](https://github.com/erb805/Senior-Project-Photos/blob/main/Complete_Logger_Diagram_bb.png?raw=true)
 ![](https://github.com/erb805/Senior-Project-Photos/blob/main/Receiver_wiring_diagram.png?raw=true)
+
+# Step 4: Install Python 3
+Install python 3 on your windows machine [Link](https://www.python.org/downloads/)
+
+# Step 5: Microcontroller Setup
+Connect both receiver and solar logger to your computer
+Upload the corresponding Arduino code to the respective boards (you will need a micro usb cable)
+
+# Step 6: Acquire a tv remote
+Once the hardware has been setup, and Arduino code uploaded to microcontrollers, press the '1' button on your remote
+This will put the solar logger into the "record data state"
+
+# Step 7: Run the python script
+run SerialDataLogger.py with the receiver plugged into your computer
+I like to use pyIDLE for this
+Make sure the serial monitor on your Arduino IDE is closed
+This program is now listening for packets
+
+# Step 8: Attempt to read data
+For help on this, please see video demo on Testing Page of this wiki
