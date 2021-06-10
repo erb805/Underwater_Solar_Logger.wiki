@@ -1,1 +1,0 @@
-<insert hardware components, etc...>
