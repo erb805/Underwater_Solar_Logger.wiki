@@ -1,4 +1,4 @@
-Welcome to the Underwater_Solar_Logger wiki!
+Welcome to the Underwater Solar Logger wiki!
 
 ![](https://github.com/erb805/Senior-Project-Photos/blob/main/clear_water.jpg?raw=true)
 
